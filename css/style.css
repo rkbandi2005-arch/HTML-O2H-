@@ -1168,3 +1168,63 @@ textarea.form-control {
     height: 18px;
     fill: currentColor;
 }
+/* ==========================
+   Soft Neon Website Effect
+   ========================== */
+
+/* Buttons */
+.btn-primary {
+    box-shadow: 0 0 10px rgba(0,255,255,0.25);
+}
+
+.btn-primary:hover {
+    box-shadow:
+        0 0 15px rgba(0,255,255,0.35),
+        0 0 25px rgba(0,255,255,0.20);
+}
+
+/* Cards */
+.card:hover,
+.feature-card:hover,
+.pricing-card:hover,
+.blog-card:hover {
+    box-shadow:
+        0 0 15px rgba(0,255,255,0.15),
+        0 0 25px rgba(0,255,255,0.08);
+}
+
+/* Navigation Links */
+.nav-link:hover {
+    color: #7df9ff;
+    text-shadow: 0 0 8px rgba(0,255,255,0.4);
+}
+
+/* Logo */
+.logo:hover {
+    text-shadow: 0 0 10px rgba(0,255,255,0.4);
+}
+
+/* Form Inputs */
+.form-control:focus {
+    border-color: #00ffff;
+    box-shadow: 0 0 10px rgba(0,255,255,0.25);
+}
+
+/* Pricing Recommended Card */
+.pricing-card.recommended {
+    box-shadow:
+        0 0 20px rgba(0,255,255,0.15),
+        0 0 35px rgba(0,255,255,0.08);
+}
+
+/* Footer Social Icons */
+.footer-social-link:hover {
+    box-shadow:
+        0 0 10px rgba(0,255,255,0.25);
+}
+
+/* Theme Toggle */
+.theme-toggle-btn:hover {
+    box-shadow:
+        0 0 10px rgba(0,255,255,0.25);
+}

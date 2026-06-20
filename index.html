@@ -13,7 +13,7 @@
     <link rel="stylesheet" href="css/style.css">
     <link rel="stylesheet" href="css/responsive.css">
 </head>
-<body>
+<body class="dark-theme">
 
     <!-- Sticky Glassmorphic Header -->
     <header class="header">
@@ -36,28 +36,8 @@
                 <a href="#contact" class="nav-link">Contact</a>
             </nav>
 
-            <!-- Navigation Actions (Theme Toggle & CTA) -->
+            <!-- Navigation Actions -->
             <div class="nav-actions">
-                <!-- Theme Toggle Button -->
-                <button id="theme-toggle" class="theme-toggle-btn" aria-label="Toggle dark mode" title="Toggle dark mode">
-                    <!-- Moon Icon (Visible in Light Mode) -->
-                    <svg class="moon-icon" viewBox="0 0 24 24" aria-hidden="true">
-                        <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/>
-                    </svg>
-                    <!-- Sun Icon (Visible in Dark Mode) -->
-                    <svg class="sun-icon" viewBox="0 0 24 24" aria-hidden="true">
-                        <circle cx="12" cy="12" r="5"/>
-                        <line x1="12" y1="1" x2="12" y2="3"/>
-                        <line x1="12" y1="21" x2="12" y2="23"/>
-                        <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/>
-                        <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/>
-                        <line x1="1" y1="12" x2="3" y2="12"/>
-                        <line x1="21" y1="12" x2="23" y2="12"/>
-                        <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/>
-                        <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/>
-                    </svg>
-                </button>
-
                 <!-- CTA Button -->
                 <a href="#pricing" class="btn btn-primary">Get Started</a>
 
@@ -403,6 +383,18 @@
                                     <p>100 Innovation Way, Silicon Valley, CA</p>
                                 </div>
                             </div>
+
+                            <div class="contact-detail-item">
+                                <div class="contact-detail-icon" aria-hidden="true">
+                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                        <path d="M22 16.92v3a2 2 0 0 1-2.18 2A19.79 19.79 0 0 1 2 5.18 2 2 0 0 1 4 3h3a2 2 0 0 1 2 1.72 12.4 12.4 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 10.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.4 12.4 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
+                                    </svg>
+                                </div>
+                                <div class="contact-detail-text">
+                                    <h4>Phone Support</h4>
+                                    <p>+91 74168 06160</p>
+                                </div>
+                            </div>
                         </div>
                     </div>
 
@@ -411,13 +403,13 @@
                         <form id="contact-form" novalidate>
                             <div class="form-group">
                                 <label for="name" class="form-label">Full Name</label>
-                                <input type="text" id="name" name="name" class="form-control" placeholder="John Doe" required aria-required="true">
+                                <input type="text" id="name" name="name" class="form-control" placeholder="Ram" required aria-required="true">
                                 <div id="name-error" class="error-msg" role="alert"></div>
                             </div>
                             
                             <div class="form-group">
                                 <label for="email" class="form-label">Email Address</label>
-                                <input type="email" id="email" name="email" class="form-control" placeholder="john@example.com" required aria-required="true">
+                                <input type="email" id="email" name="email" class="form-control" placeholder="Ram1811@example.com" required aria-required="true">
                                 <div id="email-error" class="error-msg" role="alert"></div>
                             </div>
 

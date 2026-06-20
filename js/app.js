@@ -356,3 +356,16 @@ function renderSkeletonLoaders(container) {
 function capitalizeFirstLetter(string) {
     return string.charAt(0).toUpperCase() + string.slice(1);
 }
+function selectPlan(plan) {
+    localStorage.setItem("selectedPlan", plan);
+
+    document.getElementById("selectedPlan").value = plan;
+}
+
+window.onload = function () {
+    const plan = localStorage.getItem("selectedPlan");
+
+    if (plan) {
+        document.getElementById("selectedPlan").value = plan;
+    }
+};
